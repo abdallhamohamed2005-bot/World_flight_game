@@ -4,7 +4,7 @@
 **ID:** 231005623  
 **Course:** Computer Graphics  
 ## Gameplay Trailer
-
+NOTE: THIS TRAILER IS IN LOW QUALITY BECAUSE THE MAXIMUM FOR GITHUB US UPLOAD IS 10MB
 https://github.com/user-attachments/assets/78fa28a7-2987-42cf-abce-9f4b28319f6a
 
 
