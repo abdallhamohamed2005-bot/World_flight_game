@@ -1,0 +1,292 @@
+newmtl Trims1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Trims1Tex.png
+map_Kd Trims1Tex.png
+map_d Trims1Tex.png
+
+newmtl FrontBodyPart1Mtl
+Material Color
+Ka 0.804559 0.804559 0.84337
+Kd 0.804559 0.804559 0.84337
+Ks 0.324979 0.324979 0.340655 
+
+d 1
+
+Ns 0
+
+newmtl BackProtectionGear1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka BackProtectionGear1Tex.png
+map_Kd BackProtectionGear1Tex.png
+map_d BackProtectionGear1Tex.png
+
+newmtl Light1Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.859451 0.859451 0.859451 
+
+d 0.803922
+
+Ns 0
+
+newmtl BodyLeftDoor1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka BodyLeftDoor1Tex.png
+map_Kd BodyLeftDoor1Tex.png
+map_d BodyLeftDoor1Tex.png
+
+newmtl Strobe4Mtl
+Material Color
+Ka 0.180144 0 0
+Kd 0.180144 0 0
+Ks 0.164602 0 0 
+
+d 1
+
+Ns 0
+
+newmtl Blades1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Blades1Tex.png
+map_Kd Blades1Tex.png
+map_d Blades1Tex.png
+
+newmtl BodyPart2Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.0221955 0.0228144 0.0263848 
+
+d 1
+
+Ns 0
+
+newmtl CargoRightDoor1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka CargoRightDoor1Tex.png
+map_Kd CargoRightDoor1Tex.png
+map_d CargoRightDoor1Tex.png
+
+newmtl BodyPart1Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.379929 0.379929 0.379929 
+
+d 1
+
+Ns 0
+
+newmtl Engine1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.403922 0.403922 0.403922 
+
+d 1
+
+Ns 0
+
+map_Ka Engine1Tex.png
+map_Kd Engine1Tex.png
+map_d Engine1Tex.png
+
+newmtl Gear2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Gear2Tex.png
+map_Kd Gear2Tex.png
+map_d Gear2Tex.png
+
+newmtl LeftElevator1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka LeftElevator1Tex.png
+map_Kd LeftElevator1Tex.png
+map_d LeftElevator1Tex.png
+
+newmtl LeftProtectionBackGear1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka LeftProtectionBackGear1Tex.png
+map_Kd LeftProtectionBackGear1Tex.png
+map_d LeftProtectionBackGear1Tex.png
+
+newmtl Partwipers1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000162248 0.000162248 0.000162248 
+
+d 1
+
+Ns 0
+
+newmtl LeftTail1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka LeftTail1Tex.png
+map_Kd LeftTail1Tex.png
+map_d LeftTail1Tex.png
+
+newmtl RightProtectionFrontGear2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.403922 0.403922 0.403922 
+
+d 1
+
+Ns 0
+
+map_Ka RightProtectionFrontGear2Tex.png
+map_Kd RightProtectionFrontGear2Tex.png
+map_d RightProtectionFrontGear2Tex.png
+
+newmtl RightTail1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka RightTail1Tex.png
+map_Kd RightTail1Tex.png
+map_d RightTail1Tex.png
+
+newmtl Strobe1Mtl
+Material Color
+Ka 0.315763 0 0
+Kd 0.315763 0 0
+Ks 0.288521 0 0 
+
+d 1
+
+Ns 0
+
+newmtl WingbodyLights1Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.00653774 0.0172813 0.0288293 
+
+d 0.301961
+
+Ns 0
+
+newmtl Winglets1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Winglets1Tex.png
+map_Kd Winglets1Tex.png
+map_d Winglets1Tex.png
+
+newmtl Part1Mtl
+Material Color
+Ka 0.0111261 0.0869013 0.493616
+Kd 0.0111261 0.0869013 0.493616
+Ks 0.000305422 0.00238552 0.0135502 
+
+d 1
+
+Ns 0
+
+newmtl Strobe3Mtl
+Material Color
+Ka 0 1 0
+Kd 0 1 0
+Ks 0 0.913726 0 
+
+d 1
+
+Ns 0
+
+newmtl Strobe5Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.859451 0.859451 0.859451 
+
+d 1
+
+Ns 0
+

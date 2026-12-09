@@ -1,0 +1,48 @@
+# Blender 5.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl CPD
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd source/CPD_basecolor.png
+map_Ns source/CPD_roughness.png
+map_refl source/CPD_metallic.png
+map_Bump -bm 1.000000 source/CPD_normal.png
+
+newmtl CPP
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd source/CPP_basecolor.png
+map_Ns source/CPP_roughness.png
+map_refl source/CPP_metallic.png
+map_Bump -bm 1.000000 source/CPP_normal.png
+
+newmtl CPP_Glasses
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.629921
+illum 6
+map_Kd source/CPP_basecolor.png
+map_Ns source/CPP_roughness.png
+map_refl source/CPP_metallic.png
+map_Bump -bm 1.000000 source/CPP_normal.png
+
+newmtl EyeTransparent
+Ns 819.951599
+Ka 1.000000 1.000000 1.000000
+Kd 0.035218 0.035218 0.035218
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.275591
+illum 9

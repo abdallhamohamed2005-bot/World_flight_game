@@ -1,0 +1,23 @@
+{
+  "music_volume": 1.0,
+  "sfx_volume": 1.0,
+  "default_camera": "CHASE",
+  "invert_pitch": false,
+  "fullscreen": true,
+  "keybinds": {
+    "throttle_up": 119,
+    "throttle_down": 115,
+    "steer_left": 97,
+    "steer_right": 100,
+    "pitch_up": 1073741906,
+    "pitch_down": 1073741905,
+    "boost": 120,
+    "camera": 99,
+    "flaps": 118,
+    "brake": 98,
+    "radio": 114,
+    "fire": 32,
+    "map": 9,
+    "weather": 103
+  }
+}

@@ -1,0 +1,20 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local runtime save & audit artifacts
+story_save.json
+audit_*.png
+render_nile_audit.py
+audit_nile_full.py
+
+# Auto-generated 3D mesh geometry caches (rebuilt automatically at runtime; many > 100 MB)
+*.npz
+
+# Large raw media & 3D assets exceeding GitHub's 100 MB single-file limit
+assets/city/paris/textures/paris.obj
+assets/Airport/terminal3.obj
+assets/cut scenes/Funeral Scene.mp4
